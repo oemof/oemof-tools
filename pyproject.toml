@@ -36,7 +36,6 @@ classifiers=[
 ]
 requires-python = ">=3.10"
 
-
 [project.urls]
 Homepage = "https://github.com/oemof/oemof-tools"
 Documentation = "https://oemof-tools.readthedocs.io/"
@@ -48,6 +47,28 @@ dev = [
     "pytest",
     "sphinx",
     "sphinx_rtd_theme",
+]
+
+[tool.flit.sdist]
+include = [
+    "AUTHORS.rst",
+    "CHANGELOG.rst",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.rst",
+    "LICENSES/*.txt",
+    "README.rst",
+    "VERSION",
+    "tox.ini",
+    "ci/",
+    "docs/",
+    "examples/",
+    "src/",
+    "tests/",
+    "tutorials/",
+    ".coveragerc",
+    ".editorconfig",
+    ".pep8speaks.yml",
+    ".readthedocs.yaml",
 ]
 
 [tool.black]
